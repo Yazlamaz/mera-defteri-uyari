@@ -25,7 +25,8 @@
       "iller": [
         "Antalya",
         "Alanya",
-        "Kaş"
+        "Kaş",
+        "Anamur"
       ],
       "deniz": "Akdeniz",
       "bas": "2026-12-27T01:00:00+03:00",
@@ -35,15 +36,18 @@
     },
     {
       "no": 683,
-      "bolge": "Doğu Akdeniz batısı",
+      "bolge": "Doğu Akdeniz doğusu",
       "iller": [
-        "Mersin"
+        "Mersin",
+        "Adana",
+        "Hatay",
+        "İskenderun"
       ],
       "deniz": "Akdeniz",
       "bas": "2026-12-27T01:00:00+03:00",
       "bit": "2026-12-28T06:00:00+03:00",
       "baslik": "Meteoroloji: Akdeniz'de fırtına",
-      "alt": "27 Aralık 01.00 - 28 Aralık 06.00. Doğu Akdeniz'in güneyi."
+      "alt": "27 Aralık 01.00 - 28 Aralık 06.00. Doğu Akdeniz'in doğusunun güneyi."
     },
     {
       "no": 685,

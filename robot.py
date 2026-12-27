@@ -25,8 +25,9 @@ def bolgeler(m):
     for ad, k in YER:
         m, n = re.subn(k, " ", m, flags=re.I)
         if n: b.append(ad)
-    if "Doğu Akdeniz batısı" in b or "Doğu Akdeniz doğusu" in b: b = [x for x in b if x != "Doğu Akdeniz"]  # başlıktaki genel ad
-    return b
+    # Başlıktaki genel ad, metinde parçası yazıyorsa atılır: "Akdeniz" + "Batı Akdeniz" -> "Batı Akdeniz"
+    ozel = lambda x: any(y != x and (y.endswith(x) or y.startswith(x + " ")) for y in b) or (x == "Ege" and "Marmaris-Kaş" in b)
+    return [x for x in b if not ozel(x)]
 
 def oku(h):
     """Haber sayfası -> (no, bölgeler, başlangıç, bitiş); deniz fırtınası uyarısı değilse None; kalıp bozuksa ValueError"""

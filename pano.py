@@ -19,10 +19,10 @@ B = {
  "Güney Ege": ("Güney Ege'de", "Ege", "İzmir Aydın Muğla Çeşme Kuşadası Bodrum Datça"),
  "Ege": ("Ege'de", "Ege", "Çanakkale Balıkesir Edirne İzmir Aydın Muğla Saroz Ayvalık Çeşme Kuşadası Bodrum Datça"),
  "Marmaris-Kaş": ("Marmaris-Kaş arasında", None, "Muğla Marmaris Fethiye Kaş"),
- "Batı Akdeniz": ("Batı Akdeniz'de", "Akdeniz", "Antalya Alanya Kaş"),
+ "Batı Akdeniz": ("Batı Akdeniz'de", "Akdeniz", "Antalya Alanya Kaş Anamur"),
  "Doğu Akdeniz": ("Doğu Akdeniz'de", "Akdeniz", "Mersin Adana Hatay İskenderun"),
  "Doğu Akdeniz batısı": ("Akdeniz'de", "Akdeniz", "Mersin"),
- "Doğu Akdeniz doğusu": ("Akdeniz'de", "Akdeniz", "Adana Hatay İskenderun"),
+ "Doğu Akdeniz doğusu": ("Akdeniz'de", "Akdeniz", "Mersin Adana Hatay İskenderun"),
  "Akdeniz": ("Akdeniz'de", "Akdeniz", "Antalya Alanya Kaş Mersin Adana Hatay İskenderun"),
 }
 dur = lambda m: sys.exit("YAZILMADI: " + m)
