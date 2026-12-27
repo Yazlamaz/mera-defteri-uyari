@@ -1,0 +1,46 @@
+{
+  "kontrol": "2026-12-27T23:00:00+03:00",
+  "uyarilar": [
+    {
+      "no": 681,
+      "iller": [
+        "Çanakkale",
+        "Balıkesir",
+        "İzmir",
+        "Edirne",
+        "Saroz",
+        "Ayvalık"
+      ],
+      "deniz": "Ege",
+      "bas": "2026-12-26T09:00:00+03:00",
+      "bit": "2026-12-28T10:00:00+03:00",
+      "baslik": "Meteoroloji: Kuzey Ege'de fırtına",
+      "alt": "28 Aralık 10.00'a kadar. Kuzey Ege."
+    },
+    {
+      "no": 683,
+      "iller": [
+        "Mersin",
+        "Antalya",
+        "Alanya"
+      ],
+      "bas": "2026-12-27T01:00:00+03:00",
+      "bit": "2026-12-28T06:00:00+03:00",
+      "baslik": "Meteoroloji: Akdeniz'de fırtına",
+      "alt": "27 Aralık 01.00 - 28 Aralık 06.00. Antalya-Anamur, Doğu Akdeniz'in güneyi.",
+      "adres": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26040683y"
+    },
+    {
+      "no": 685,
+      "iller": [
+        "Mersin",
+        "Antalya",
+        "Alanya"
+      ],
+      "bas": "2026-12-28T02:00:00+03:00",
+      "bit": "2026-12-28T17:00:00+03:00",
+      "baslik": "Meteoroloji: Akdeniz'de fırtına",
+      "alt": "28 Aralık 02.00 - 17.00. Doğu Akdeniz'in batısı."
+    }
+  ]
+}
