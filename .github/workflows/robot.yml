@@ -1,0 +1,27 @@
+name: Uyarı robotu
+on:
+  schedule:
+    - cron: "47 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [robot.py, .github/workflows/robot.yml]
+permissions:
+  contents: write
+concurrency: pano
+jobs:
+  bak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - id: robot
+        run: python3 robot.py
+      - name: Panoya yaz
+        if: ${{ !cancelled() }}
+        run: |
+          git diff --quiet uyari.json && exit 0
+          git config user.name "uyari-robotu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Robot: uyarılara bakıldı" uyari.json
+          git push origin HEAD:main || { git pull --rebase origin main && git push origin HEAD:main; }
