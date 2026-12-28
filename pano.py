@@ -2,7 +2,7 @@
 """uyari.json'u yazan tek araç. Dosya elle düzenlenmez.
   pano.py ekle --no 690 --bolge "Kuzey Ege" --bas "2026-12-29 09:00" --bit "2026-12-30 18:00" [--yer "Doğu Akdeniz'in batısı"]
   pano.py sil --no 690          (Meteoroloji uyarıyı geri çektiyse)
-  pano.py kontrol               (bakıldı: son kontrol saatini yazar, bitenleri atar)
+  pano.py kontrol               (bakıldı: son kontrol saatini yazar, biteli bir gün geçenleri atar (uygulama ölü dalga için kullanır))
   pano.py liste
 Saatler Türkiye saatidir."""
 import argparse, json, os, sys
@@ -49,5 +49,5 @@ if a.is_ == "ekle":
     d["uyarilar"] = [x for x in d["uyarilar"] if (x["no"], x.get("bolge")) != (a.no, a.bolge)] + [u]
 elif a.is_ == "sil": d["uyarilar"] = [x for x in d["uyarilar"] if x["no"] != a.no]
 elif a.is_ == "kontrol": d["kontrol"] = simdi.isoformat()
-if a.is_ != "liste": d["uyarilar"] = sorted((x for x in d["uyarilar"] if datetime.fromisoformat(x["bit"]) > simdi), key=lambda x: x["bas"]); yaz(d)
+if a.is_ != "liste": d["uyarilar"] = sorted((x for x in d["uyarilar"] if datetime.fromisoformat(x["bit"]) > simdi - timedelta(hours=24)), key=lambda x: x["bas"]); yaz(d)
 print("son kontrol", d["kontrol"]); [print(x["no"], "|", x["baslik"], "|", x["alt"], "|", " ".join(x["iller"])) for x in d["uyarilar"]]
