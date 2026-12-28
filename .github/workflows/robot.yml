@@ -1,7 +1,7 @@
 name: Uyarı robotu
 on:
   schedule:
-    - cron: "47 */2 * * *"
+    - cron: "17,47 * * * *"  # GitHub çoğunu atlıyor, sık yazınca günde yeterince tutuyor
   workflow_dispatch:
   push:
     branches: [main]
