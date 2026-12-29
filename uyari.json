@@ -1,17 +1,20 @@
 {
-  "kontrol": "2026-12-29T10:11:19+03:00",
+  "kontrol": "2026-12-29T18:47:50+03:00",
   "uyarilar": [
     {
-      "no": 685,
-      "bolge": "Doğu Akdeniz batısı",
+      "no": 689,
+      "bolge": "Batı Akdeniz",
       "iller": [
-        "Mersin"
+        "Antalya",
+        "Alanya",
+        "Kaş",
+        "Anamur"
       ],
       "deniz": "Akdeniz",
-      "bas": "2026-12-28T02:00:00+03:00",
-      "bit": "2026-12-28T17:00:00+03:00",
-      "baslik": "Meteoroloji: Akdeniz'de fırtına",
-      "alt": "28 Aralık 02.00 - 17.00. Doğu Akdeniz'in batısı."
+      "bas": "2026-12-29T18:00:00+03:00",
+      "bit": "2026-12-30T12:00:00+03:00",
+      "baslik": "Meteoroloji: Batı Akdeniz'de fırtına",
+      "alt": "29 Aralık 18.00 - 30 Aralık 12.00. Batı Akdeniz."
     }
   ]
 }
