@@ -1,20 +1,4 @@
 {
-  "kontrol": "2026-12-31T06:43:05+03:00",
-  "uyarilar": [
-    {
-      "no": 689,
-      "bolge": "Batı Akdeniz",
-      "iller": [
-        "Antalya",
-        "Alanya",
-        "Kaş",
-        "Anamur"
-      ],
-      "deniz": "Akdeniz",
-      "bas": "2026-12-29T18:00:00+03:00",
-      "bit": "2026-12-30T12:00:00+03:00",
-      "baslik": "Meteoroloji: Batı Akdeniz'de fırtına",
-      "alt": "29 Aralık 18.00 - 30 Aralık 12.00. Batı Akdeniz."
-    }
-  ]
+  "kontrol": "2026-12-31T14:38:25+03:00",
+  "uyarilar": []
 }
